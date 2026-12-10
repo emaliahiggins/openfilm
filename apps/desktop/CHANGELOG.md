@@ -1,5 +1,30 @@
 # @openfilm/desktop
 
+## 0.5.6
+
+### Patch Changes
+
+- [#621](https://github.com/openfilm/openfilm/pull/621) [`e568ceb`](https://github.com/openfilm/openfilm/commit/e568ceb53ad5e11b07b169df14173f25bba5797a) Thanks [@WEBGRS](https://github.com/WEBGRS)! - A long text on the canvas is kept whole. A note, what it said before, or a node's words over 20,000 characters were cut when the board was saved, with nothing said; the rest was gone once the project was opened again.
+
+- [#622](https://github.com/openfilm/openfilm/pull/622) [`b1f9a6c`](https://github.com/openfilm/openfilm/commit/b1f9a6ce31c125585461c4a0062121caf1551d06) Thanks [@WEBGRS](https://github.com/WEBGRS)! - On Windows, a project can be deleted right after a chat in it. The agent's process stays in the project's folder between messages, and Windows will not move a folder a process works in, so deleting said "Could not delete" until the agent's session closed on its own. Deleting now closes it first, as renaming does.
+
+- [#629](https://github.com/openfilm/openfilm/pull/629) [`0d3afa8`](https://github.com/openfilm/openfilm/commit/0d3afa8f19ccdc4c0c0b6f000d1ae8604a0659f2) Thanks [@Eyup-16](https://github.com/Eyup-16)! - Desktop: open `openfilm://` community links and Settings commands even when no project tab is open yet.
+
+- [#632](https://github.com/openfilm/openfilm/pull/632) [`f511233`](https://github.com/openfilm/openfilm/commit/f511233bc4c900a6637ffa29de91f430a5e788b4) Thanks [@Eyup-16](https://github.com/Eyup-16)! - Linux: open a Linux terminal emulator when signing in to, installing, or updating an agent from Settings.
+
+- [#631](https://github.com/openfilm/openfilm/pull/631) [`9ecce45`](https://github.com/openfilm/openfilm/commit/9ecce452089dadafc57712d1c537884cd9ee30e9) Thanks [@Eyup-16](https://github.com/Eyup-16)! - Linux: keep pop-out editor window bounds synced when maximizing or entering full screen, flash the taskbar on unfocused turn notifications, and match deep-link URL schemes case-insensitively.
+
+- [#627](https://github.com/openfilm/openfilm/pull/627) [`b2ae432`](https://github.com/openfilm/openfilm/commit/b2ae432f8888512a2e1104fddd000bc577357095) Thanks [@WEBGRS](https://github.com/WEBGRS)! - A long answer of a plugin's action keeps its text. One run in a process of its own sends a long answer in pieces, and a Chinese, Japanese or Korean character, an accented letter or an emoji cut between two pieces came out as "�".
+
+- [#620](https://github.com/openfilm/openfilm/pull/620) [`a275084`](https://github.com/openfilm/openfilm/commit/a2750840dd754776931351e1142981b3d179daeb) Thanks [@WEBGRS](https://github.com/WEBGRS)! - On the canvas, a group's "Make all" leaves what is made and unchanged. It made again, and paid for again, a clip from a first frame with no shape picked, anything whose words name a picture or clip with @, a voice-over in the default voice, and, once the board was opened again, some nodes whose settings were picked in another order than they are saved in.
+
+- [#623](https://github.com/openfilm/openfilm/pull/623) [`91b5df0`](https://github.com/openfilm/openfilm/commit/91b5df0f5d9719571de0d4f08c10645173517f4a) Thanks [@WEBGRS](https://github.com/WEBGRS)! - On Windows, an agent that runs its commands in Git Bash, as Claude Code does, finds the app's own `openfilm`. The app wrote it only as `openfilm.cmd`, which Git Bash does not find by the name `openfilm`: the command was missing there, or was another, older one installed with npm.
+
+- [#625](https://github.com/openfilm/openfilm/pull/625) [`a1a838e`](https://github.com/openfilm/openfilm/commit/a1a838eb8def1b6d9294c6b03e0bfa76a4b36d4d) Thanks [@WEBGRS](https://github.com/WEBGRS)! - A command's switch may come before its words: `openfilm film render --4k 3-6` renders that stretch in 4K, and `openfilm film look --full a.mp4` watches that video. The word after the switch was taken as its value, so the switch was turned off and the word dropped, without a message.
+
+- Updated dependencies [[`920792e`](https://github.com/openfilm/openfilm/commit/920792e464dce4e2da99e6521c983c848d167b11), [`e568ceb`](https://github.com/openfilm/openfilm/commit/e568ceb53ad5e11b07b169df14173f25bba5797a), [`9c4c19a`](https://github.com/openfilm/openfilm/commit/9c4c19afcd7218fe75c805122c0cd1059a6c57ad), [`b1f9a6c`](https://github.com/openfilm/openfilm/commit/b1f9a6ce31c125585461c4a0062121caf1551d06), [`0d3afa8`](https://github.com/openfilm/openfilm/commit/0d3afa8f19ccdc4c0c0b6f000d1ae8604a0659f2), [`b1366c5`](https://github.com/openfilm/openfilm/commit/b1366c56d53a08644d9db8cf441cbe6f27ebf322), [`b2ae432`](https://github.com/openfilm/openfilm/commit/b2ae432f8888512a2e1104fddd000bc577357095), [`a275084`](https://github.com/openfilm/openfilm/commit/a2750840dd754776931351e1142981b3d179daeb), [`86958e1`](https://github.com/openfilm/openfilm/commit/86958e1d957bc458c99f9f68dfcd93e3f3178d1e), [`f8d5df3`](https://github.com/openfilm/openfilm/commit/f8d5df3e37426843264981bc91ce8a0df4581ff4), [`a1a838e`](https://github.com/openfilm/openfilm/commit/a1a838eb8def1b6d9294c6b03e0bfa76a4b36d4d)]:
+  - openfilm@0.5.6
+
 ## 0.5.5
 
 ### Patch Changes
